@@ -18,6 +18,5 @@ public class IfeElse {
         }else {
             System.out.println("Rank: Gennim");
         }
-
     }
 }

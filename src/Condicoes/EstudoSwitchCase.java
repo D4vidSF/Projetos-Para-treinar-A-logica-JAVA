@@ -19,7 +19,6 @@ public class EstudoSwitchCase {
             case 1:
                 System.out.println("Usuario escolheu o Naruto Uzumaki");
                 break;
-
             case 2:
                 System.out.println("Usuario escolheu o Sasuke Uchiha");
                 break;
